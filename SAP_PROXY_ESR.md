@@ -4,6 +4,7 @@
 2. Абоп шлёт:
 
 `GET /rep/applcomp/ext service=APPLCOMP&method=release */*`  узнать уровень пиая
+
 `GET /rep/query/ext service=QUERY&method=GENERIC&body=QUERY_REQUEST_XML&release=3.0 text/html`  получить объекты ESR
 
 ## /rep/applcomp/ext
