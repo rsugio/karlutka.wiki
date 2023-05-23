@@ -1,0 +1,5 @@
+# Роли пользователя PIFAEUSER
+
+В CAE: SAP_XI_RWB_SERV_USER
+
+В SLD: SAP_SLD_CONFIGURATOR
